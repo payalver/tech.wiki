@@ -2,7 +2,7 @@ It is no doubt that Facebook is one of the most utilized social media networks; 
 
 Amongst all other splendid features that Facebook has to offer lies the Facebook poll. The Facebook poll allows you to ask a question to the audience while providing them two options to choose from. The final result declares a cumulative percentage depending upon the number of people voting for a particular preference. You will learn how to [create a poll on Facebook](https://contactforhelp.com/blog/how-can-i-create-a-poll-on-facebook/) messenger using your desktop or Smartphone in this blog.
 
-**SMARTPHONE CREATE A POLL ON FACEBOOK MESSENGER **
+**SMARTPHONE CREATE A POLL ON FACEBOOK MESSENGER**
 
 [Make a poll on Facebook messenger](https://contactforhelp.com/blog/how-can-i-create-a-poll-on-facebook/) using your Smartphone in just a few simple steps. Please note that these steps apply to the Facebook messenger application on your Smartphone. Refer and follow the instructions below.
 •	First and foremost, open the Facebook messenger application on your Smartphone
